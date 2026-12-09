@@ -1,1 +1,96 @@
- index.html
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E Se Fosse Diferente?</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#090d18;
+color:white;
+}
+header{
+padding:25px 20px;
+text-align:center;
+background:#111a2c;
+border-bottom:1px solid #26344e;
+}
+header h1{color:#d8b46a;font-size:27px}
+header p{color:#bdc5d5}
+.hero{
+padding:65px 22px;
+text-align:center;
+background:linear-gradient(160deg,#182640,#090d18);
+}
+.hero h2{font-size:34px}
+.hero p{color:#c1c9d8;line-height:1.6}
+button{
+background:#d8b46a;
+color:#101522;
+border:0;
+padding:15px 25px;
+border-radius:8px;
+font-weight:bold;
+font-size:16px;
+}
+main{padding:25px 20px}
+.story{
+background:#151e30;
+padding:22px;
+border-radius:12px;
+margin-bottom:18px;
+border:1px solid #28364d;
+}
+.story h3{color:#e5c47e}
+.story p{color:#c1c9d8;line-height:1.6}
+footer{
+text-align:center;
+padding:30px;
+color:#8994a8;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>E Se Fosse Diferente?</h1>
+<p>Uma realidade. Mil possibilidades.</p>
+</header>
+
+<section class="hero">
+<h2>E se o mundo não fosse como conhecemos?</h2>
+<p>Histórias que desafiam sua imaginação e fazem você questionar tudo.</p>
+<button onclick="document.getElementById('historias').scrollIntoView({behavior:'smooth'})">
+Descubra agora
+</button>
+</section>
+
+<main id="historias">
+<h2>Nossas histórias</h2>
+
+<article class="story">
+<h3>E se os dinossauros nunca tivessem desaparecido?</h3>
+<p>Imagine um planeta onde humanos e dinossauros dividissem o mesmo mundo. Como seriam nossas cidades?</p>
+</article>
+
+<article class="story">
+<h3>E se pudéssemos voltar no tempo?</h3>
+<p>Você mudaria uma decisão do passado mesmo sabendo que isso poderia transformar o futuro?</p>
+</article>
+
+<article class="story">
+<h3>E se ninguém precisasse dormir?</h3>
+<p>O mundo teria mais oportunidades ou simplesmente perderíamos algo essencial da vida?</p>
+</article>
+</main>
+
+<footer>
+<p>© 2026 E Se Fosse Diferente?</p>
+<p>Imagine. Questione. Descubra.</p>
+</footer>
+</body>
+</html>
+
