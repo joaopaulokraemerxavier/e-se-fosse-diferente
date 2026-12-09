@@ -2,6 +2,117 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1224">
+  <meta name="description" content="E Se Fosse Diferente? Uma realidade. Mil possibilidades. Histórias e perguntas para imaginar outros mundos.">
+  <title>E Se Fosse Diferente?</title>
+  <style>
+    :root{--bg:#0b1224;--panel:#121d35;--gold:#e7c783;--cream:#f5f0e6;--muted:#b9c2d3;--line:rgba(231,199,131,.2)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 50% -20%,#263858 0%,var(--bg) 55%);color:var(--cream);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1080px,90%);margin:auto}
+    header{padding:22px 0;border-bottom:1px solid var(--line)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-size:1.12rem;letter-spacing:.08em;color:var(--gold)}
+    nav{display:flex;gap:22px;font:500 .9rem Arial,sans-serif;color:var(--muted)}
+    nav a:hover{color:var(--gold)}
+    .hero{min-height:570px;display:grid;place-items:center;text-align:center;padding:90px 0 80px;position:relative}
+    .eyebrow{font:600 .75rem Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+    h1{font-size:clamp(2.7rem,8vw,5.6rem);line-height:1.04;max-width:850px;margin:22px auto}
+    .hero p{font-size:clamp(1.05rem,2.4vw,1.35rem);color:var(--muted);margin:18px 0 32px}
+    .btn{display:inline-block;padding:13px 23px;border:1px solid var(--gold);border-radius:3px;color:var(--gold);font:600 .9rem Arial,sans-serif;letter-spacing:.04em;transition:.2s}
+    .btn:hover{background:var(--gold);color:var(--bg)}
+    section{padding:65px 0}
+    .intro{text-align:center;max-width:760px;margin:auto}
+    .intro h2,.section-title{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:400;margin:8px 0 16px}
+    .intro p{color:var(--muted);font-size:1.08rem}
+    .section-kicker{font:600 .72rem Arial,sans-serif;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
+    .stories{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+    .story{padding:27px 24px;background:linear-gradient(145deg,rgba(27,42,69,.9),rgba(16,26,47,.9));border:1px solid var(--line);min-height:225px}
+    .story .number{color:var(--gold);font:.8rem Arial,sans-serif;letter-spacing:.12em}
+    .story h3{font-size:1.45rem;font-weight:400;margin:17px 0 9px}
+    .story p{color:var(--muted);font-size:.96rem;margin:0}
+    .participate{margin:25px auto 75px;padding:48px 28px;text-align:center;background:linear-gradient(120deg,rgba(32,49,78,.8),rgba(17,27,48,.9));border:1px solid var(--line)}
+    .participate p{color:var(--muted);max-width:620px;margin:0 auto 24px}
+    footer{border-top:1px solid var(--line);padding:24px 0;color:#9ba8bd;font:.82rem Arial,sans-serif;text-align:center}
+    @media(max-width:700px){
+      .nav{align-items:flex-start;flex-direction:column}
+      nav{gap:18px}
+      .hero{min-height:500px;padding:75px 0}
+      .stories{grid-template-columns:1fr}
+      .story{min-height:0}
+      section{padding:48px 0}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#inicio">E SE FOSSE DIFERENTE?</a>
+      <nav aria-label="Navegação principal">
+        <a href="#historias">Histórias</a>
+        <a href="#participe">Participe</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero wrap" id="inicio">
+      <div>
+        <div class="eyebrow">Um convite à imaginação</div>
+        <h1>E se o mundo não fosse como conhecemos?</h1>
+        <p>Uma realidade. Mil possibilidades.</p>
+        <a class="btn" href="#historias">Explore outras possibilidades</a>
+      </div>
+    </section>
+    <section class="wrap">
+      <div class="intro">
+        <div class="section-kicker">Que bom ter você aqui</div>
+        <h2>Uma pergunta pode mudar tudo.</h2>
+        <p>Imagine por um instante que as coisas fossem diferentes. Que pequenas escolhas criassem grandes mudanças. Aqui, cada pergunta abre uma porta para um universo novo — e você está convidado a atravessá-la.</p>
+      </div>
+    </section>
+    <section class="wrap" id="historias">
+      <div class="section-kicker">Comece a imaginar</div>
+      <h2 class="section-title">E se...?</h2>
+      <div class="stories">
+        <article class="story">
+          <div class="number">01 — TEMPO</div>
+          <h3>E se ninguém precisasse dormir?</h3>
+          <p>Como seria viver com horas infinitas no dia? O que faríamos com todo esse tempo?</p>
+        </article>
+        <article class="story">
+          <div class="number">02 — PASSADO</div>
+          <h3>E se os dinossauros ainda existissem?</h3>
+          <p>Como seriam nossas cidades, nossas casas e a vida ao lado desses gigantes?</p>
+        </article>
+        <article class="story">
+          <div class="number">03 — FUTURO</div>
+          <h3>E se pudéssemos viajar no tempo?</h3>
+          <p>Voltar para mudar uma escolha ou avançar para descobrir o que nos espera?</p>
+        </article>
+      </div>
+    </section>
+    <section class="wrap" id="participe">
+      <div class="participate">
+        <div class="section-kicker">Este espaço também é seu</div>
+        <h2 class="section-title">E se a próxima grande pergunta fosse sua?</h2>
+        <p>As melhores ideias podem nascer de qualquer pessoa. Traga sua curiosidade, imagine sem limites e compartilhe suas perguntas com a gente.</p>
+        <a class="btn" href="mailto:contato@exemplo.com?subject=Minha%20ideia%20para%20E%20Se%20Fosse%20Diferente">Envie sua ideia</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">E Se Fosse Diferente? · Uma realidade. Mil possibilidades.</div>
+  </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>E Se Fosse Diferente?</title>
